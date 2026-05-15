@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Black background -->
+  <rect width="512" height="512" fill="#0a0a0a" rx="80"/>
+  <!-- Gold outer ring -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#f5c518" stroke-width="12"/>
+  <!-- Gold inner circle -->
+  <circle cx="256" cy="256" r="180" fill="#1a1000"/>
+  <!-- Ghana flag star (black star) in gold -->
+  <polygon points="256,100 278,180 362,180 296,228 318,308 256,260 194,308 216,228 150,180 234,180"
+           fill="#f5c518"/>
+  <!-- SHATTARP text -->
+  <text x="256" y="360" font-family="Arial Black, Arial" font-weight="900" font-size="48"
+        fill="#f5c518" text-anchor="middle" letter-spacing="2">SHATTA</text>
+  <text x="256" y="410" font-family="Arial Black, Arial" font-weight="900" font-size="36"
+        fill="#ffffff" text-anchor="middle" letter-spacing="4">RP CITY</text>
+</svg>
